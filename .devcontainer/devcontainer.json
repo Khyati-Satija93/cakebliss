@@ -1,0 +1,16 @@
+{
+  "name": "CakeBliss PHP & MySQL",
+  "image": "https://microsoft.com",
+  "features": {
+    "ghcr.io/devcontainers-contrib/features/mariadb-homebrew:1": {}
+  },
+  "forwardPorts":,
+  "portsAttributes": {
+    "8000": {
+      "label": "CakeBliss Web App",
+      "onAutoForward": "openPreview"
+    }
+  },
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "postStartCommand": "sudo service mariadb start || sudo service mysql start; php -S 0.0.0.0:8000"
+}
