@@ -11,3 +11,4 @@
   "postCreateCommand": "bash .devcontainer/setup.sh",
   "postStartCommand": "sudo service mariadb start && php -S 0.0.0.0:8000"
 }
+
